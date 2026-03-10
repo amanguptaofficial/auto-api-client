@@ -1,0 +1,11 @@
+src/
+examples/
+__tests__/
+*.test.ts
+*.test.js
+tsconfig.json
+jest.config.js
+.eslintrc.json
+.prettierrc
+.gitignore
+node_modules/

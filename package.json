@@ -1,0 +1,67 @@
+{
+  "name": "auto-api-client",
+  "version": "1.0.0",
+  "description": "Automatically generate TypeScript API clients and React hooks from your Express/Fastify server routes",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "auto-api-client": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "keywords": [
+    "api",
+    "client",
+    "generator",
+    "typescript",
+    "react",
+    "hooks",
+    "express",
+    "fastify",
+    "sdk",
+    "auto-generate",
+    "code-generation"
+  ],
+  "author": "Aman Gupta",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amanguptaofficial/auto-api-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amanguptaofficial/auto-api-client/issues"
+  },
+  "homepage": "https://github.com/amanguptaofficial/auto-api-client#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "commander": "^11.1.0",
+    "glob": "^11.0.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.19.1",
+    "@typescript-eslint/parser": "^6.19.1",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2"
+  }
+}
