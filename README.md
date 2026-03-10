@@ -3,7 +3,10 @@
 **Automatically generate TypeScript API clients and React hooks from your Express/Fastify server routes. Save hours of manual coding!**
 
 [![npm version](https://img.shields.io/npm/v/auto-api-client.svg)](https://www.npmjs.com/package/auto-api-client)
+[![npm downloads](https://img.shields.io/npm/dm/auto-api-client.svg)](https://www.npmjs.com/package/auto-api-client)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> **Auto-generate TypeScript API clients, React Query hooks, and TypeScript types from Express/Fastify routes. Zero configuration. Supports JavaScript and TypeScript. Save 4-6 hours per project.**
 
 ## 🎯 Why Use This Package?
 
@@ -430,5 +433,19 @@ Built for developers who are tired of writing API clients manually.
 ---
 
 **Stop writing API clients manually. Start generating them automatically.** 🚀
+
+## 🔍 Search Keywords
+
+This package helps with: **API client generator**, **TypeScript API client**, **React hooks generator**, **Express API client**, **Fastify API client**, **auto generate API client**, **TypeScript SDK generator**, **React Query hooks generator**, **REST API client**, **API wrapper generator**, **code generation**, **boilerplate reduction**, **fullstack development**, **monorepo API client**, **backend to frontend**, **API client from routes**, **Express routes to TypeScript**, **auto generate React hooks**, **TypeScript types generator**.
+
+## 📈 Popular Use Cases
+
+- **Full-stack developers** building Express + React apps
+- **Backend teams** sharing APIs with frontend teams
+- **Startups** needing fast API client generation
+- **Agencies** working on multiple projects
+- **Developers** tired of writing repetitive API code
+- **Teams** using monorepo architecture
+- **Projects** requiring type-safe API clients
 
 **Made with ❤️ for the Node.js community**
